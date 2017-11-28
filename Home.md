@@ -1,1 +1,1 @@
-## # Lokaverkefni í VEF2B
+## Lokaverkefni í VEF2B
