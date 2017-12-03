@@ -2,7 +2,7 @@
 
 * #### JQuery
 
-       Ég þarf að nota JQuery til þess að geta notað google maps. 
+   Ég þarf að nota JQuery til þess að geta notað google maps. 
        Svo er hægt að gera mikið meira með JQuery yfirhöfuð.
 
 * #### APIs.is/earthquake/is 
