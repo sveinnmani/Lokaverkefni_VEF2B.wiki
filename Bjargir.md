@@ -7,7 +7,7 @@
 
 * #### APIs.is/earthquake/is 
        
-       Ég notaði þessa vefþjónustu til þess að ná í gögn um jarðskjálfta á Íslandi.
+Ég notaði þessa vefþjónustu til þess að ná í gögn um jarðskjálfta á Íslandi.
 
 
 * #### Google Maps API
