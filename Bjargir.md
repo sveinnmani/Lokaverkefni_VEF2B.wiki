@@ -12,7 +12,7 @@
 
 * #### Google Maps API
 
-  Nota þetta Api til þess að ná í gögn til þess að birta kort af Íslandi.
+       Nota þetta Api til þess að ná í gögn til þess að birta kort af Íslandi.
 
 * #### NoUiSlider
 
