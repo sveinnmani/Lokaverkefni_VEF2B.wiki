@@ -7,7 +7,7 @@
 
 * #### APIs.is/earthquake/is 
        
-Ég notaði þessa vefþjónustu til þess að ná í gögn um jarðskjálfta á Íslandi.
+       Ég notaði þessa vefþjónustu til þess að ná í gögn um jarðskjálfta á Íslandi.
 
 
 * #### Google Maps API
@@ -16,9 +16,11 @@
 
 * #### NoUiSlider
 
-       Ég nota NoUiSlider til að búa til slider fyrir forritið sem flokkar skjálftana eftir stærð þeirra.
+       Ég nota NoUiSlider til að búa til slider fyrir forritið
+       sem flokkar skjálftana eftir stærð þeirra.
 
 
 * #### Moment.js
 
-       Ég notaði Moment.js til þess að umbreyta sniði á tímanum sem ég fæ úr breytu frá apis.is/earthquake/is
+       Ég notaði Moment.js til þess að umbreyta sniði á 
+       tímanum sem ég fæ úr breytu frá apis.is/earthquake/is
