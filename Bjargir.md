@@ -1,7 +1,7 @@
 ## Það sem ég notaði
 
 * JQuery
-
+  sdssd
 
 * NoUiSlider
 
